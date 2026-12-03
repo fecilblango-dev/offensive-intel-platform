@@ -6,3 +6,6 @@ DerivedData/
 build/
 *.xcuserstate
 .DS_Store
+
+# Distribution bundle (regenerate with: git archive --format=zip --prefix=BLEProximity/ -o BLEProximity.zip HEAD)
+*.zip
