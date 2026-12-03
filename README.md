@@ -24,6 +24,8 @@ earbuds, watch, tracker tag or BLE beacon.
 
 ## Building
 
+**New to this? Follow [SETUP.md](SETUP.md) for full step-by-step instructions and a tool checker (`scripts/check-setup.sh`).**
+
 You need a Mac with **Xcode 15+** and a **real iPad**. The simulator has no
 Bluetooth.
 
